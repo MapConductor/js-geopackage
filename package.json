@@ -1,0 +1,40 @@
+{
+  "name": "@mapconductor/js-geopackage",
+  "version": "0.5.0",
+  "description": "Framework-independent GeoPackage extension core for MapConductor (shared by react-geopackage and vue-geopackage)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --watch",
+    "clean": "rm -rf dist",
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "author": "MapConductor",
+  "license": "Apache-2.0",
+  "peerDependencies": {},
+  "dependencies": {
+    "@mapconductor/js-sdk-core": "^0.6.0"
+  },
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "maps",
+    "geopackage",
+    "raster",
+    "typescript"
+  ]
+}
