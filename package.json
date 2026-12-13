@@ -25,7 +25,7 @@
   "license": "Apache-2.0",
   "peerDependencies": {},
   "dependencies": {
-    "@mapconductor/js-sdk-core": "^0.6.0"
+    "@mapconductor/js-sdk-core": "^0.5.1"
   },
   "devDependencies": {
     "tsup": "^9.0.0",
