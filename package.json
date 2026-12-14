@@ -12,8 +12,13 @@
       "require": "./dist/index.js"
     }
   },
+  "bin": {
+    "mapconductor-geopackage": "./bin/mapconductor-geopackage.mjs"
+  },
   "files": [
-    "dist"
+    "dist",
+    "bin",
+    "tool"
   ],
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts",
